@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "t001",
+    "name": "APTT (Activated Partial Thromboplastin Time)",
+    "price": 520,
+    "method": "Clot Based Assay",
+    "sampleType": "Sodium Citrate (Up to mark)",
+    "tat": "2 Hrs",
+    "category": "Coagulation"
+  },
+  {
+    "id": "t002",
+    "name": "Adenosine Deaminase (ADA)",
+    "price": 750,
+    "method": "Spectrophotometry",
+    "sampleType": "Serum/Body Fluids",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t003",
+    "name": "Adrenocorticotropic Hormone (ACTH)",
+    "price": 1500,
+    "method": "CLIA",
+    "sampleType": "2-3 ml EDTA",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t004",
+    "name": "AFB Stain",
+    "price": 500,
+    "method": "Microscopy",
+    "sampleType": "Sputum/Fluid/Pus/Tissue/Urine",
+    "tat": "Same Day",
+    "category": "Microbiology"
+  },
+  {
+    "id": "t005",
+    "name": "AFB Sputum",
+    "price": 500,
+    "method": "Microscopy",
+    "sampleType": "Sample in a sterile container",
+    "tat": "Same Day",
+    "category": "Microbiology"
+  },
+  {
+    "id": "t006",
+    "name": "Alpha Feto Protein (Maternal)",
+    "price": 800,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "3 Hrs",
+    "category": "Cancer Markers"
+  },
+  {
+    "id": "t007",
+    "name": "Allergy Profile: Food (Veg) 66 Allergens",
+    "price": 7500,
+    "method": "CLIA & ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "4 Days",
+    "category": "Allergy"
+  },
+  {
+    "id": "t008",
+    "name": "Allergy Profile: Food (Non-Veg) 14 Allergens",
+    "price": 7500,
+    "method": "CLIA & ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "4 Days",
+    "category": "Allergy"
+  },
+  {
+    "id": "t009",
+    "name": "Allergy Profile: Food (Veg & Non-Veg) 80 Allergens",
+    "price": 7500,
+    "method": "CLIA & ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "4 Days",
+    "category": "Allergy"
+  },
+  {
+    "id": "t010",
+    "name": "Allergy Profile: Inhalant 82 Allergens",
+    "price": 7500,
+    "method": "CLIA & ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "4 Days",
+    "category": "Allergy"
+  },
+  {
+    "id": "t011",
+    "name": "Allergy Profile: Drug 29 Allergens",
+    "price": 7500,
+    "method": "CLIA & ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "4 Days",
+    "category": "Allergy"
+  },
+  {
+    "id": "t012",
+    "name": "Allergy Comprehensive Panel 191 Allergens",
+    "price": 13500,
+    "method": "CLIA & ELISA",
+    "sampleType": "3-4 ml Serum",
+    "tat": "4-5 Days",
+    "category": "Allergy"
+  },
+  {
+    "id": "t013",
+    "name": "Amylase",
+    "price": 450,
+    "method": "G7PNP",
+    "sampleType": "2-3 ml Serum",
+    "tat": "3 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t014",
+    "name": "Anti Phospholipid Syndrome Panel",
+    "price": 6000,
+    "method": "ELISA & Clot Based Assay",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t015",
+    "name": "Anti Nuclear Antibody (ANA)",
+    "price": 850,
+    "method": "Immunofluorescence",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t016",
+    "name": "ANA Profile",
+    "price": 4500,
+    "method": "Immunoblot",
+    "sampleType": "3-4 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t017",
+    "name": "ANCA-P (Perinuclear) by IFA",
+    "price": 1800,
+    "method": "Immunofluorescence",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t018",
+    "name": "ANCA-C (Anti Neutrophil Cytoplasmic) by IFA",
+    "price": 1800,
+    "method": "Immunofluorescence",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t019",
+    "name": "Anti-CCP",
+    "price": 1750,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "3 Hrs",
+    "category": "Immunology"
+  },
+  {
+    "id": "t020",
+    "name": "Anti Mullerian Hormone (AMH)",
+    "price": 1850,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "4 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t021",
+    "name": "Anti-Thyroglobulin (ATG)",
+    "price": 1300,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "4 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t022",
+    "name": "Anti TPO / Microsomal Antibody",
+    "price": 1300,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "4 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t023",
+    "name": "Apolipoprotein A1",
+    "price": 550,
+    "method": "Immunoturbidimetry",
+    "sampleType": "1-2 ml Serum",
+    "tat": "—",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t024",
+    "name": "Apolipoprotein B",
+    "price": 550,
+    "method": "Immunoturbidimetry",
+    "sampleType": "1-2 ml Serum",
+    "tat": "—",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t025",
+    "name": "ASO",
+    "price": 550,
+    "method": "Immunoturbidimetry",
+    "sampleType": "1-2 ml Serum",
+    "tat": "4 Hrs",
+    "category": "Immunology"
+  },
+  {
+    "id": "t026",
+    "name": "Auto Immune Hepatitis Panel",
+    "price": 10000,
+    "method": "Immunoblot",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t027",
+    "name": "Beta-2-Glycoprotein IgG",
+    "price": 1200,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t028",
+    "name": "Beta-2-Glycoprotein IgM",
+    "price": 1200,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t029",
+    "name": "Beta HCG Free",
+    "price": 1400,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Next Day",
+    "category": "Hormone"
+  },
+  {
+    "id": "t030",
+    "name": "Beta HCG Total",
+    "price": 950,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t031",
+    "name": "Bilirubin Direct",
+    "price": 300,
+    "method": "Colorimetric",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Liver"
+  },
+  {
+    "id": "t032",
+    "name": "Bilirubin Total",
+    "price": 300,
+    "method": "Colorimetric",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Liver"
+  },
+  {
+    "id": "t033",
+    "name": "Biopsy Extra Large",
+    "price": 1900,
+    "method": "Microscopy",
+    "sampleType": "Tissue in formalin",
+    "tat": "4-5 Days",
+    "category": "Histopathology"
+  },
+  {
+    "id": "t034",
+    "name": "Biopsy Large",
+    "price": 1300,
+    "method": "Microscopy",
+    "sampleType": "Tissue in formalin",
+    "tat": "4-5 Days",
+    "category": "Histopathology"
+  },
+  {
+    "id": "t035",
+    "name": "Biopsy Medium",
+    "price": 800,
+    "method": "Microscopy",
+    "sampleType": "Tissue in formalin",
+    "tat": "4-5 Days",
+    "category": "Histopathology"
+  },
+  {
+    "id": "t036",
+    "name": "Biopsy Small",
+    "price": 650,
+    "method": "Microscopy",
+    "sampleType": "Tissue in formalin",
+    "tat": "4-5 Days",
+    "category": "Histopathology"
+  },
+  {
+    "id": "t037",
+    "name": "Blood Group ABO & RH Typing",
+    "price": 160,
+    "method": "Tube Agglutination",
+    "sampleType": "2-3 ml WB-EDTA",
+    "tat": "6 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t038",
+    "name": "Bad Obstetric History (BOH) Panel",
+    "price": 7500,
+    "method": "Clot Based/ELISA/ECLIA/IFA",
+    "sampleType": "3-4 ml Serum + Sodium Citrate",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t039",
+    "name": "CA-125",
+    "price": 1200,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cancer Markers"
+  },
+  {
+    "id": "t040",
+    "name": "CA-19.9",
+    "price": 1350,
+    "method": "CMIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cancer Markers"
+  },
+  {
+    "id": "t041",
+    "name": "Calcium",
+    "price": 200,
+    "method": "Arsenazo",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t042",
+    "name": "Calprotectin Fecal",
+    "price": 4500,
+    "method": "ELISA",
+    "sampleType": "Stool",
+    "tat": "Same Day",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t043",
+    "name": "Carcino Embryonic Antigen (CEA)",
+    "price": 900,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "4 Hrs",
+    "category": "Cancer Markers"
+  },
+  {
+    "id": "t044",
+    "name": "Cardiac Risk Markers",
+    "price": 2800,
+    "method": "Immunoturbidimetric",
+    "sampleType": "1-2 ml Serum",
+    "tat": "4 Hrs",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t045",
+    "name": "Cardiolipin IgG",
+    "price": 900,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t046",
+    "name": "Cardiolipin IgM",
+    "price": 900,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t047",
+    "name": "CBNAAT GENEXPERT",
+    "price": 3500,
+    "method": "RT-PCR",
+    "sampleType": "Any Fluid/Pus/Sputum/Urine/Tissue",
+    "tat": "Same Day",
+    "category": "Microbiology"
+  },
+  {
+    "id": "t048",
+    "name": "CD3/CD4",
+    "price": 1500,
+    "method": "Flow Cytometry",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Next Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t049",
+    "name": "CD3/CD4/CD8",
+    "price": 2000,
+    "method": "Flow Cytometry",
+    "sampleType": "3-4 ml Serum",
+    "tat": "Next Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t050",
+    "name": "Cholesterol Total",
+    "price": 200,
+    "method": "Enzymatic CHOD-PAP",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t051",
+    "name": "Cholinesterase",
+    "price": 1100,
+    "method": "Spectrophotometry",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t052",
+    "name": "CK-MB",
+    "price": 420,
+    "method": "IFCC Method/Immunoinhibition",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t053",
+    "name": "Complementary C3",
+    "price": 650,
+    "method": "Immunoturbidimetric",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Immunology"
+  },
+  {
+    "id": "t054",
+    "name": "Complementary C4",
+    "price": 650,
+    "method": "Immunoturbidimetric",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Immunology"
+  },
+  {
+    "id": "t055",
+    "name": "Complete Blood Count (CBC)",
+    "price": 330,
+    "method": "Electrical Impedance",
+    "sampleType": "EDTA Sample",
+    "tat": "6 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t056",
+    "name": "Cortisol (Morning/Evening/Random)",
+    "price": 1000,
+    "method": "CMIA/CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "4 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t057",
+    "name": "Direct Coombs Test",
+    "price": 550,
+    "method": "Agglutination",
+    "sampleType": "1-2 ml Serum",
+    "tat": "12 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t058",
+    "name": "Indirect Coombs Test",
+    "price": 550,
+    "method": "Agglutination",
+    "sampleType": "1-2 ml Serum",
+    "tat": "12 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t059",
+    "name": "Copper",
+    "price": 1450,
+    "method": "Direct Colorimetric",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t060",
+    "name": "C-Peptide (Fasting/PP/Random)",
+    "price": 1050,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "8 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t061",
+    "name": "C-Reactive Protein",
+    "price": 500,
+    "method": "Immunoturbidimetric",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t062",
+    "name": "Creatinine Kinase",
+    "price": 200,
+    "method": "IFCC Standardized NADPH",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t063",
+    "name": "Culture (Urine/Sputum/PUS/Stool/Swab)",
+    "price": 900,
+    "method": "Conventional",
+    "sampleType": "Urine/Sputum/PUS/Stool/Swab",
+    "tat": "3 Days",
+    "category": "Microbiology"
+  },
+  {
+    "id": "t064",
+    "name": "D-Dimer",
+    "price": 1100,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Sod. Citrate",
+    "tat": "Same Day",
+    "category": "Coagulation"
+  },
+  {
+    "id": "t065",
+    "name": "Dengue IgG/IgM/NS1 - ELISA",
+    "price": 1700,
+    "method": "ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t066",
+    "name": "Dengue (IgG & IgM) Rapid",
+    "price": 600,
+    "method": "Rapid",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t067",
+    "name": "Dengue Antigen (NS1) Rapid",
+    "price": 500,
+    "method": "Rapid",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t068",
+    "name": "DHEA-S",
+    "price": 1200,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "4 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t069",
+    "name": "Double Marker (FMF Software)",
+    "price": 1300,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Hormone"
+  },
+  {
+    "id": "t070",
+    "name": "Electrolytes",
+    "price": 450,
+    "method": "ISE",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t071",
+    "name": "ESR",
+    "price": 150,
+    "method": "Capillary Photometry / Westergren",
+    "sampleType": "2-3 ml WB-EDTA",
+    "tat": "2 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t072",
+    "name": "Estrogen (E2)",
+    "price": 600,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Hormone"
+  },
+  {
+    "id": "t073",
+    "name": "Ferritin",
+    "price": 700,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t074",
+    "name": "Fertility-1 (LH, FSH, Prolactin)",
+    "price": 1500,
+    "method": "CMIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t075",
+    "name": "Fertility-2 (LH, FSH, Prolactin, AMH)",
+    "price": 1800,
+    "method": "CMIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t076",
+    "name": "Fluid Analysis (Biochemical)",
+    "price": 800,
+    "method": "Biochemical",
+    "sampleType": "Any Body Fluid",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t077",
+    "name": "First Trimester Preeclampsia Screen (PAAP-A, PIGF)",
+    "price": 6500,
+    "method": "ECLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "2 Days",
+    "category": "Hormone"
+  },
+  {
+    "id": "t078",
+    "name": "Folic Acid (Folate)",
+    "price": 1300,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Vitamin"
+  },
+  {
+    "id": "t079",
+    "name": "FSH",
+    "price": 500,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t080",
+    "name": "FT3",
+    "price": 150,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t081",
+    "name": "FT4",
+    "price": 150,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t082",
+    "name": "Free Thyroid Profile (FT3, FT4, TSH)",
+    "price": 500,
+    "method": "CMIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t083",
+    "name": "Free Light Chain (Kappa & Lambda)",
+    "price": 7000,
+    "method": "Nephelometry",
+    "sampleType": "2-3 ml Serum",
+    "tat": "2 Days",
+    "category": "Immunology"
+  },
+  {
+    "id": "t084",
+    "name": "Glucose (Fasting/PP/Random)",
+    "price": 150,
+    "method": "Hexokinase",
+    "sampleType": "Sodium Fluoride Vacutainer",
+    "tat": "6 Hrs",
+    "category": "Diabetes"
+  },
+  {
+    "id": "t085",
+    "name": "Glucose Tolerance Test (GTT) Gestational",
+    "price": 300,
+    "method": "Hexokinase",
+    "sampleType": "Sodium Fluoride Vacutainer",
+    "tat": "6 Hrs",
+    "category": "Diabetes"
+  },
+  {
+    "id": "t086",
+    "name": "HB Electrophoresis",
+    "price": 1600,
+    "method": "Electrophoresis",
+    "sampleType": "2 ml WB-EDTA",
+    "tat": "Next Day",
+    "category": "Blood"
+  },
+  {
+    "id": "t087",
+    "name": "HbA1c (Glycated Hemoglobin)",
+    "price": 600,
+    "method": "HPLC",
+    "sampleType": "2 ml WB-EDTA",
+    "tat": "6 Hrs",
+    "category": "Diabetes"
+  },
+  {
+    "id": "t088",
+    "name": "HBeAg",
+    "price": 900,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t089",
+    "name": "HBsAg",
+    "price": 900,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t090",
+    "name": "HCV ELISA",
+    "price": 900,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t091",
+    "name": "HBV DNA Qualitative PCR",
+    "price": 6000,
+    "method": "RT-PCR",
+    "sampleType": "3-5 ml EDTA Blood",
+    "tat": "3-5 Days",
+    "category": "Molecular"
+  },
+  {
+    "id": "t092",
+    "name": "HBV DNA Quantitative PCR (Viral Load)",
+    "price": 7000,
+    "method": "RT-PCR",
+    "sampleType": "3-5 ml EDTA Blood",
+    "tat": "3-5 Days",
+    "category": "Molecular"
+  },
+  {
+    "id": "t093",
+    "name": "HCV RNA Qualitative PCR",
+    "price": 4500,
+    "method": "RT-PCR",
+    "sampleType": "3-5 ml EDTA Blood",
+    "tat": "3-5 Days",
+    "category": "Molecular"
+  },
+  {
+    "id": "t094",
+    "name": "HCV RNA Quantitative PCR (Viral Load)",
+    "price": 7500,
+    "method": "RT-PCR",
+    "sampleType": "3-5 ml EDTA Blood",
+    "tat": "3-5 Days",
+    "category": "Molecular"
+  },
+  {
+    "id": "t095",
+    "name": "HIV - ELISA",
+    "price": 850,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t096",
+    "name": "HIV - CLIA",
+    "price": 950,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t097",
+    "name": "HIV - Rapid",
+    "price": 500,
+    "method": "Rapid",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t098",
+    "name": "HLA B27",
+    "price": 2200,
+    "method": "Flow Cytometry",
+    "sampleType": "2-4 ml WB-EDTA",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t099",
+    "name": "Homocysteine",
+    "price": 900,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t100",
+    "name": "Human Papilloma Virus (HPV) DNA PCR",
+    "price": 4000,
+    "method": "RT-PCR",
+    "sampleType": "Female: Cervical Swab / Male: Oral",
+    "tat": "Same Day",
+    "category": "Molecular"
+  },
+  {
+    "id": "t101",
+    "name": "HS-CRP",
+    "price": 760,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t102",
+    "name": "HSV-1 IgG",
+    "price": 1200,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t103",
+    "name": "HSV-1 IgM",
+    "price": 1200,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t104",
+    "name": "HSV-1/2 IgG",
+    "price": 2400,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t105",
+    "name": "HSV-1/2 IgM",
+    "price": 2400,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t106",
+    "name": "HSV-2 IgG",
+    "price": 1200,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t107",
+    "name": "HSV-2 IgM",
+    "price": 1200,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t108",
+    "name": "IgE Total",
+    "price": 900,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Immunology"
+  },
+  {
+    "id": "t109",
+    "name": "Infertility Profile I (LH, FSH, Prolactin)",
+    "price": 1500,
+    "method": "CLIA/CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t110",
+    "name": "Infertility Profile II (LH, FSH, Prolactin & AMH)",
+    "price": 2500,
+    "method": "CLIA/CMIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t111",
+    "name": "Insulin (Fasting/PP/Random)",
+    "price": 800,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "8 Hrs",
+    "category": "Diabetes"
+  },
+  {
+    "id": "t112",
+    "name": "Influenza Panel (A, B, H1N1, H3N2)",
+    "price": 7500,
+    "method": "RT-PCR",
+    "sampleType": "Nasal/Throat/Nasopharyngeal Swab",
+    "tat": "Same Day",
+    "category": "Molecular"
+  },
+  {
+    "id": "t113",
+    "name": "Iron",
+    "price": 400,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t114",
+    "name": "Iron Profile (With Ferritin)",
+    "price": 700,
+    "method": "Colorimetric, Ferene and CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t115",
+    "name": "Iron Profile (Without Ferritin)",
+    "price": 450,
+    "method": "Colorimetric, Ferene",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t116",
+    "name": "Karyotyping (Chromosomal Analysis)",
+    "price": 4500,
+    "method": "Karyotyping",
+    "sampleType": "4 ml Sodium Heparin + Clinical History",
+    "tat": "14 Days",
+    "category": "Genetics"
+  },
+  {
+    "id": "t117",
+    "name": "Karyotyping Husband & Wife",
+    "price": 8500,
+    "method": "Karyotyping",
+    "sampleType": "4 ml Sodium Heparin + Clinical History",
+    "tat": "14 Days",
+    "category": "Genetics"
+  },
+  {
+    "id": "t118",
+    "name": "LH",
+    "price": 500,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t119",
+    "name": "Lipase",
+    "price": 650,
+    "method": "Colorimetric, Quinone Dye",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t120",
+    "name": "Lipid Profile",
+    "price": 600,
+    "method": "Spectrophotometry",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t121",
+    "name": "Liver Function Test (LFT)",
+    "price": 600,
+    "method": "Spectrophotometry",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Liver"
+  },
+  {
+    "id": "t122",
+    "name": "Lupus Anti Coagulant (drvvt)",
+    "price": 2500,
+    "method": "Clot Based Assay",
+    "sampleType": "Sodium Citrate (Up to mark)",
+    "tat": "Same Day",
+    "category": "Coagulation"
+  },
+  {
+    "id": "t123",
+    "name": "Magnesium",
+    "price": 450,
+    "method": "Enzymatic",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t124",
+    "name": "Mycobacterium Tuberculosis (TB PCR)",
+    "price": 2500,
+    "method": "RT-PCR",
+    "sampleType": "Sputum/Fluid/PUS/Tissue/Urine",
+    "tat": "Same Day",
+    "category": "Molecular"
+  },
+  {
+    "id": "t125",
+    "name": "NT-Pro-BNP",
+    "price": 2600,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "8 Hrs",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t126",
+    "name": "PAP Smear",
+    "price": 600,
+    "method": "Microscopy",
+    "sampleType": "Slides with proper fixative",
+    "tat": "Next Day",
+    "category": "Histopathology"
+  },
+  {
+    "id": "t127",
+    "name": "Peripheral Smear",
+    "price": 250,
+    "method": "Microscopy",
+    "sampleType": "1-2 ml EDTA Sample",
+    "tat": "6 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t128",
+    "name": "Phospholipid Screen",
+    "price": 1200,
+    "method": "ELISA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Immunology"
+  },
+  {
+    "id": "t129",
+    "name": "Platelet Count",
+    "price": 200,
+    "method": "Electrical Impedance",
+    "sampleType": "1-2 ml EDTA Sample",
+    "tat": "6 Hrs",
+    "category": "Blood"
+  },
+  {
+    "id": "t130",
+    "name": "Placental Growth Factor (PLGF-1)",
+    "price": 4500,
+    "method": "ECLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "2 Days",
+    "category": "Hormone"
+  },
+  {
+    "id": "t131",
+    "name": "Potassium",
+    "price": 250,
+    "method": "ICT",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t132",
+    "name": "Prolactin",
+    "price": 500,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t133",
+    "name": "Protein Electrophoresis",
+    "price": 1000,
+    "method": "Electrophoresis",
+    "sampleType": "1-2 ml Serum",
+    "tat": "3 Days",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t134",
+    "name": "Protein Total",
+    "price": 200,
+    "method": "Biuret",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t135",
+    "name": "PSA Free",
+    "price": 850,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Cancer Markers"
+  },
+  {
+    "id": "t136",
+    "name": "PSA Total",
+    "price": 800,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cancer Markers"
+  },
+  {
+    "id": "t137",
+    "name": "PT INR",
+    "price": 400,
+    "method": "Clotting time with Ca",
+    "sampleType": "Sodium Citrate (Up to mark)",
+    "tat": "Same Day",
+    "category": "Coagulation"
+  },
+  {
+    "id": "t138",
+    "name": "PTH Intact",
+    "price": 1600,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t139",
+    "name": "Quadruple Marker",
+    "price": 3250,
+    "method": "CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "2 Days",
+    "category": "Hormone"
+  },
+  {
+    "id": "t140",
+    "name": "Quantiferon TB Gold Plus",
+    "price": 2800,
+    "method": "ELISA",
+    "sampleType": "4 ml WB-Lithium Heparin",
+    "tat": "2 Days",
+    "category": "Microbiology"
+  },
+  {
+    "id": "t141",
+    "name": "Renal Function Test (With Electrolytes)",
+    "price": 900,
+    "method": "Individual Test Methods",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Kidney"
+  },
+  {
+    "id": "t142",
+    "name": "Renal Function Test (Without Electrolytes)",
+    "price": 650,
+    "method": "Individual Test Methods",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Kidney"
+  },
+  {
+    "id": "t143",
+    "name": "RF (Rheumatoid Factor)",
+    "price": 400,
+    "method": "Immunoturbidimetric",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Immunology"
+  },
+  {
+    "id": "t144",
+    "name": "SGOT",
+    "price": 250,
+    "method": "NADH w/o P-5-P",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Liver"
+  },
+  {
+    "id": "t145",
+    "name": "SGPT",
+    "price": 250,
+    "method": "NADH w/o P-5-P",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Liver"
+  },
+  {
+    "id": "t146",
+    "name": "Sodium",
+    "price": 200,
+    "method": "ICT",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "t147",
+    "name": "Thyroid Profile (T3, T4, TSH)",
+    "price": 500,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t148",
+    "name": "Thyroid Profile V (T3, T4, FT3, FT4, TSH)",
+    "price": 1000,
+    "method": "CMIA/CLIA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t149",
+    "name": "Testosterone Free",
+    "price": 1500,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Hormone"
+  },
+  {
+    "id": "t150",
+    "name": "Testosterone Total",
+    "price": 800,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Hormone"
+  },
+  {
+    "id": "t151",
+    "name": "Thyroglobulin",
+    "price": 1800,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t152",
+    "name": "TORCH IgG",
+    "price": 1800,
+    "method": "CLIA / ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t153",
+    "name": "TORCH IgG/IgM (10 Parameters)",
+    "price": 4200,
+    "method": "CLIA / ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t154",
+    "name": "TORCH IgG/IgM (8 Parameters)",
+    "price": 3000,
+    "method": "CLIA / ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t155",
+    "name": "TORCH IgM",
+    "price": 1800,
+    "method": "CLIA / ELISA",
+    "sampleType": "2-3 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t156",
+    "name": "Triple Marker",
+    "price": 2100,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Hormone"
+  },
+  {
+    "id": "t157",
+    "name": "Troponin I (Sensitive)",
+    "price": 1200,
+    "method": "CMIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Cardiac"
+  },
+  {
+    "id": "t158",
+    "name": "TSH",
+    "price": 200,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t159",
+    "name": "TSH Receptor Antibody",
+    "price": 4000,
+    "method": "CMIA/CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Thyroid"
+  },
+  {
+    "id": "t160",
+    "name": "UPCR",
+    "price": 450,
+    "method": "Spectrophotometry",
+    "sampleType": "10-15 ml Urine",
+    "tat": "6 Hrs",
+    "category": "Kidney"
+  },
+  {
+    "id": "t161",
+    "name": "Urea",
+    "price": 200,
+    "method": "Urease",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Kidney"
+  },
+  {
+    "id": "t162",
+    "name": "Uric Acid",
+    "price": 200,
+    "method": "Uricase",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Kidney"
+  },
+  {
+    "id": "t163",
+    "name": "Urine Examination",
+    "price": 200,
+    "method": "Automated Strip Test",
+    "sampleType": "10-15 ml Urine",
+    "tat": "6 Hrs",
+    "category": "Kidney"
+  },
+  {
+    "id": "t164",
+    "name": "Urine Microalbumin",
+    "price": 600,
+    "method": "Immunoturbidimetric",
+    "sampleType": "10-15 ml Urine",
+    "tat": "6 Hrs",
+    "category": "Kidney"
+  },
+  {
+    "id": "t165",
+    "name": "Vitamin B12",
+    "price": 900,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Vitamin"
+  },
+  {
+    "id": "t166",
+    "name": "Vitamin D 25-Hydroxy",
+    "price": 1000,
+    "method": "CLIA",
+    "sampleType": "1-2 ml Serum",
+    "tat": "6 Hrs",
+    "category": "Vitamin"
+  },
+  {
+    "id": "t167",
+    "name": "Widal Test (Slide Method)",
+    "price": 200,
+    "method": "Slide Agglutination",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Same Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t168",
+    "name": "Widal Test (Tube Method)",
+    "price": 1000,
+    "method": "Tube Agglutination",
+    "sampleType": "1-2 ml Serum",
+    "tat": "Next Day",
+    "category": "Serology"
+  },
+  {
+    "id": "t169",
+    "name": "UPT (Urine Pregnancy Test)",
+    "price": 200,
+    "method": "Rapid",
+    "sampleType": "10-15 ml Urine",
+    "tat": "Same Day",
+    "category": "Hormone"
+  }
+]
