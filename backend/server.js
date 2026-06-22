@@ -20,7 +20,6 @@ const cors     = require('cors');
 const app  = express();
 const PORT = process.env.PORT || 3001;
 const DB   = path.join(__dirname, 'tests.json');
-const { getReply } = require('./chatbotService');
 
 // ── Middleware ───────────────────────────────────────────────────────────────
 app.use(cors());
@@ -147,20 +146,7 @@ app.delete('/api/tests/:id', (req, res) => {
   res.json({ success: true, message: 'Test deleted' });
 });
 
-// Chatbot endpoint — simple rule-based responder
-app.post('/api/chatbot/message', async (req, res) => {
-  try {
-    const { message } = req.body || {};
-    if (!message || typeof message !== 'string' || message.trim().length === 0) {
-      return res.status(400).json({ success: false, message: 'Message is required' });
-    }
-    const reply = await getReply(message);
-    return res.json({ success: true, reply });
-  } catch (err) {
-    console.error('Chatbot error:', err);
-    return res.status(500).json({ success: false, message: 'Chatbot error' });
-  }
-});
+// Chatbot feature removed
 
 // Fallback: serve frontend for any unmatched route
 app.get('*', (req, res) => {
